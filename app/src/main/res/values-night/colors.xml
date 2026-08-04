@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#101116</color>
+    <color name="surface">#1B1D24</color>
+    <color name="textPrimary">#F0F1F5</color>
+    <color name="textSecondary">#8B90A0</color>
+
+    <color name="minus_bg">#262834</color>
+    <color name="minus_icon">#E2E4EC</color>
+</resources>

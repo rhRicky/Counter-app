@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">计数器</string>
+    <string name="title">计数器</string>
+    <string name="label_count">次数</string>
+    <string name="action_increase">加一</string>
+    <string name="action_decrease">减一</string>
+    <string name="action_reset">重置</string>
+</resources>

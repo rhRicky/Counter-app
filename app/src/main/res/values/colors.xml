@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#5B6CFF</color>
+    <color name="colorPrimaryDark">#4A56D6</color>
+    <color name="colorAccent">#5B6CFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="bg">#F4F5FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="textPrimary">#1D2029</color>
+    <color name="textSecondary">#9AA0AF</color>
+
+    <color name="minus_bg">#E9EBF3</color>
+    <color name="minus_icon">#3A3F4B</color>
+</resources>
